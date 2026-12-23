@@ -5,7 +5,7 @@
 const ORDINATION = {
   firstName: "Felix",
   displayName: "Felix Oyende Matengo",
-  portrait: "images/felix-small.jpg",   // the gold initial shows until it loads, or if it can't; "" for initial only
+  portrait: "images/felix-portrait.jpg", // the gold initial shows until it loads, or if it can't; "" for initial only
 
   // YouTube livestream/recording link for the Diaconate Ordination
   livestream: "https://www.youtube.com/live/lSYJS3yLwuk",
